@@ -1,0 +1,38 @@
+{
+ "project": "Canopy Above the Fig Tree",
+ "who": "Christian",
+ "asOf": "2026-12-01",
+ "from": "2026-11-06",
+ "totals": {
+  "changes": 19,
+  "prs": 0,
+  "sessions": 1,
+  "days": 7,
+  "guidance": 0
+ },
+ "byMonth": [
+  {
+   "m": "2026-11",
+   "changes": 18,
+   "prs": 0,
+   "sessions": 1
+  },
+  {
+   "m": "2026-12",
+   "changes": 1,
+   "prs": 0,
+   "sessions": 1
+  }
+ ],
+ "byArea": [
+  {
+   "t": "Website pages and pictures",
+   "changes": 17
+  },
+  {
+   "t": "Pictures",
+   "changes": 2
+  }
+ ],
+ "guidance": []
+}
