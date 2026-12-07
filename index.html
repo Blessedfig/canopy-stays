@@ -237,6 +237,12 @@ section > .wrap > h2 { display: inline-block; max-width: 100%; background: var(-
 .unit { border-top: 4px solid var(--wood-mid); }
 .unit h3, .cal h3 { font-size: 1.35rem; }
 .price b { font-family: var(--font-display); font-weight: 400; font-size: 1.7rem; }
+/* unit nameplates: big name, a small mark, an italic tagline, a line on where the name comes from */
+.unit .name { display: grid; gap: 4px; padding-bottom: 12px; border-bottom: 3px double var(--wood-light); }
+.unit .name h3 { font-size: clamp(1.7rem, 4.2vw, 2.15rem); display: flex; align-items: center; gap: 10px; color: var(--wood-dark, #4a2f14); }
+.unit .name h3 .mk { font-size: 0.7em; line-height: 1; color: var(--ribbon); }
+.unit .name .tag { font-family: var(--font-display); font-style: italic; font-size: 1.08rem; line-height: 1.35; color: var(--ink); margin: 0; }
+.unit .name .why { font-size: 0.88rem; color: var(--muted); margin: 0; }
 .notice { background: var(--band); border: 3px solid var(--wood-mid); border-left: 10px solid var(--fig); }
 .places li { border-top: 4px solid var(--wood-light); }
 .places b { font-family: var(--font-display); font-weight: 400; font-size: 1.2rem; }
@@ -542,8 +548,11 @@ html.nomo .lf, html.nomo .ff, html.nomo .rb-beetle { display: none; }
       <article class="unit">
         <img loading="lazy" decoding="async" class="cover" src="img/a1.jpg" alt="Apartment A living room with a tan sofa, navy daybed and bookshelves" width="1100" height="825">
         <span class="label">Apartment A &middot; Call no. 647.94 FIG-A</span>
-        <h3>The Aurora</h3>
-        <p class="small" style="margin:0">The 3-bed reading apartment</p>
+        <div class="name">
+          <h3><span class="mk" aria-hidden="true">&#9728;</span>The Aurora</h3>
+          <p class="tag">Morning light and room for six readers</p>
+          <p class="why">Named for Antigo&rsquo;s Aurora Street, which the founders named for &ldquo;the dawn of day.&rdquo;</p>
+        </div>
         <p class="price">from <b>$151</b> / night, plus $80 cleaning fee</p>
         <ul>
           <li>Sleeps up to 6</li>
@@ -557,12 +566,15 @@ html.nomo .lf, html.nomo .ff, html.nomo .rb-beetle { display: none; }
       <article class="unit">
         <img loading="lazy" decoding="async" class="cover" src="img/b1.jpg" alt="Apartment B kitchen and living area with oak cabinets, a small round table, a black office chair and a large TV, with manga and anime decor" width="900" height="675">
         <span class="label">Apartment B &middot; Call no. 741.5 FIG-B</span>
-        <h3>The Bento</h3>
-        <p class="small" style="margin:0">The manga and anime apartment</p>
+        <div class="name">
+          <h3><span class="mk" aria-hidden="true">&#10048;</span>The Bento</h3>
+          <p class="tag">A manga hideaway, packed like a lunch box</p>
+          <p class="why">Every compartment holds a story: wall-size anime art and a full shelf of manga to read while you stay.</p>
+        </div>
         <p class="price"><b>Coming soon</b> &middot; from <b>$100</b> / night, plus $50 cleaning fee</p>
         <ul>
           <li>Sleeps up to 2</li>
-          <li>Themed around manga</li>
+          <li>Wall-size anime and video-game art, and a shelf of about 200 manga volumes</li>
           <li>One bedroom with a queen bed</li>
           <li>Full kitchen</li>
           <li>Still being finished. Ask us about opening dates</li>
@@ -571,8 +583,11 @@ html.nomo .lf, html.nomo .ff, html.nomo .rb-beetle { display: none; }
       <article class="unit">
         <img loading="lazy" decoding="async" class="cover" src="img/c1.jpg" alt="Apartment C living room" width="1100" height="825">
         <span class="label">Apartment C &middot; Call no. 647.94 FIG-C</span>
-        <h3>The Clermont</h3>
-        <p class="small" style="margin:0">The 1-bedroom downtown</p>
+        <div class="name">
+          <h3><span class="mk" aria-hidden="true">&#10070;</span>The Clermont</h3>
+          <p class="tag">A quiet one-bedroom on the corner of Fifth and Clermont</p>
+          <p class="why">Named for the street outside your window, itself named for Robert Fulton&rsquo;s steamboat.</p>
+        </div>
         <p class="price">from <b>$100</b> / night, plus $50 cleaning fee</p>
         <ul>
           <li>Sleeps up to 2</li>
